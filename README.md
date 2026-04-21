@@ -13,7 +13,7 @@ End-to-end sales analysis of Olist, a Brazilian e-commerce platform, covering 10
 
 ## Dashboard
 The dashboard includes:
-- Total Revenue, Total Orders, and Average Order Value KPIs
+- Total Revenue, Total Orders and Average Order Value KPIs
 - Monthly Revenue Trend (Sep 2016 – Aug 2018)
 - Top 10 Product Categories by Revenue
 - Top 10 Brazilian States by Revenue
@@ -33,7 +33,7 @@ The dashboard includes:
 └── README.md
 ```
 
-## 🚀 How to Run
+## How to Run
 1. Clone this repository
 2. Open the notebook in Kaggle or Jupyter
 3. Connect the [Olist dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) from Kaggle
